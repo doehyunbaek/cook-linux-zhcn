@@ -1,726 +1,509 @@
 {
-  "generated_at": "2026-07-14T16:48:29+00:00",
+  "generated_at": "2026-12-25T17:44:59+00:00",
   "source": "https://lore.kernel.org/linux-doc/",
   "tree": "https://git.kernel.org/pub/scm/linux/kernel/git/alexs/linux.git",
-  "docs_next_revision": "1a0364f09c1311dad5ad1ccba7e169a412f6b547",
+  "docs_next_revision": "28ea7058275e78fdf512ade4a40f519552531394",
   "series": [
     {
-      "key": "0d624e16a88d",
-      "author": "Ben Guo",
-      "email": "ben.guo@openatom.club",
-      "date": "2026-07-14",
+      "key": "9377160620e3",
+      "author": "Pavee Zheng via B4 Relay",
+      "email": "devnull+pavee.zheng.gmail.com@kernel.org",
+      "date": "2026-12-04",
       "version": 3,
-      "total": 4,
-      "title": "docs/zh_CN: update rust documentation translations",
+      "total": 1,
+      "title": "docs/zh_CN: sync process/cve.rst with upstream",
       "patches": [
         {
-          "subject": "[PATCH v3 0/4] docs/zh_CN: update rust documentation translations",
-          "url": "https://lore.kernel.org/linux-doc/cover.1784000217.git.ben.guo@openatom.club/",
-          "part": 0
-        },
-        {
-          "subject": "[PATCH v3 1/4] docs/zh_CN: Update rust/quick-start.rst translation",
-          "url": "https://lore.kernel.org/linux-doc/2d8c0a3eb510a4eb39c41cb946cebfd0f7dfa5fe.1784000217.git.ben.guo@openatom.club/",
+          "subject": "[PATCH v3] docs/zh_CN: sync process/cve.rst with upstream",
+          "url": "https://lore.kernel.org/linux-doc/20261204-patch-zh-cn-cve-sync-v3-1-8491e53df59b@gmail.com/",
           "part": 1
-        },
-        {
-          "subject": "[PATCH v3 2/4] docs/zh_CN: Update rust/general-information.rst translation",
-          "url": "https://lore.kernel.org/linux-doc/2cd77353aae6a85b63ab25d44c2379224c271366.1784000217.git.ben.guo@openatom.club/",
-          "part": 2
-        },
-        {
-          "subject": "[PATCH v3 3/4] docs/zh_CN: Update rust/arch-support.rst translation",
-          "url": "https://lore.kernel.org/linux-doc/2684fbb81c5ca3321e927af7b2e61c2c6016df36.1784000217.git.ben.guo@openatom.club/",
-          "part": 3
-        },
-        {
-          "subject": "[PATCH v3 4/4] docs/zh_CN: Update rust/testing.rst translation",
-          "url": "https://lore.kernel.org/linux-doc/1279f929325818db1dbce83f931dca25f4d51ae7.1784000217.git.ben.guo@openatom.club/",
-          "part": 4
         }
       ],
-      "source": "https://lore.kernel.org/linux-doc/cover.1784000217.git.ben.guo@openatom.club/",
+      "source": "https://lore.kernel.org/linux-doc/20261204-patch-zh-cn-cve-sync-v3-1-8491e53df59b@gmail.com/",
       "status": "applied",
       "note": "Applied.",
       "references": [],
       "previous_versions": [
         {
           "version": 2,
-          "date": "2026-07-13",
-          "title": "docs/zh_CN: update rust documentation translations",
-          "source": "https://lore.kernel.org/linux-doc/cover.1783905132.git.ben.guo@openatom.club/",
-          "archived_messages": 5
-        },
-        {
-          "version": 1,
-          "date": "2026-07-08",
-          "title": "docs/zh_CN: update rust documentation translations",
-          "source": "https://lore.kernel.org/linux-doc/cover.1783480076.git.ben.guo@openatom.club/",
-          "archived_messages": 5
-        }
-      ]
-    },
-    {
-      "key": "1df10cfc2229",
-      "author": "Ethan Nelson-Moore",
-      "email": "enelsonmoore@gmail.com",
-      "date": "2026-06-13",
-      "version": 2,
-      "total": 1,
-      "title": "docs/zh_CN: fix CONFIG_CONPAT typo for CONFIG_COMPAT",
-      "patches": [
-        {
-          "subject": "[PATCH v2] docs/zh_CN: fix CONFIG_CONPAT typo for CONFIG_COMPAT",
-          "url": "https://lore.kernel.org/linux-doc/20260613183737.11434-1-enelsonmoore@gmail.com/",
-          "part": 1
-        }
-      ],
-      "source": "https://lore.kernel.org/linux-doc/20260613183737.11434-1-enelsonmoore@gmail.com/",
-      "status": "applied",
-      "note": "Applied.",
-      "references": [],
-      "previous_versions": [
-        {
-          "version": 1,
-          "date": "2026-06-13",
-          "title": "docs/zh_CN: fix CONFIG_CGROUP typo for CONFIG_CGROUPS",
-          "source": "https://lore.kernel.org/linux-doc/20260613211300.86016-1-enelsonmoore@gmail.com/",
+          "date": "2026-12-03",
+          "title": "docs/zh_CN: sync process/cve.rst with upstream",
+          "source": "https://lore.kernel.org/linux-doc/20261203-patch-zh-cn-cve-sync-v2-1-365f94316775@gmail.com/",
           "archived_messages": 1
         },
         {
           "version": 1,
-          "date": "2026-06-10",
-          "title": "docs/zh_CN: fix CONFIG_CONPAT typo for CONFIG_COMPAT",
-          "source": "https://lore.kernel.org/linux-doc/20260610231836.186610-1-enelsonmoore@gmail.com/",
+          "date": "2026-12-03",
+          "title": "docs/zh_CN: sync process/cve.rst with upstream",
+          "source": "https://lore.kernel.org/linux-doc/20261203-patch-zh-cn-cve-sync-v1-1-33a62229fd5b@gmail.com/",
           "archived_messages": 1
         }
       ]
     },
     {
-      "key": "3f60b30366ed",
-      "author": "Yan Zhu",
-      "email": "zhuyan2015@qq.com",
-      "date": "2026-05-29",
-      "version": 2,
-      "total": 1,
-      "title": "docs/zh_CN: update admin-guide/index.rst translation",
+      "key": "196c6af4fe70",
+      "author": "Weijie Yuan",
+      "email": "wy@wyuan.org",
+      "date": "2026-11-30",
+      "version": 4,
+      "total": 2,
+      "title": "docs/zh_CN: cleanup headers",
       "patches": [
         {
-          "subject": "[PATCH v2] docs/zh_CN: update admin-guide/index.rst translation",
-          "url": "https://lore.kernel.org/linux-doc/tencent_FCA3F4312E849777081742CBAF2CD6BBA007@qq.com/",
+          "subject": "[PATCH v4 0/2] docs/zh_CN: cleanup headers",
+          "url": "https://lore.kernel.org/linux-doc/20261130092246.922704000@wyuan.org/",
+          "part": 0
+        },
+        {
+          "subject": "[PATCH v4 1/2] docs/zh_CN: remove translator-related headers",
+          "url": "https://lore.kernel.org/linux-doc/20261130092548.588799000@wyuan.org/",
           "part": 1
+        },
+        {
+          "subject": "[PATCH v4 2/2] docs/zh_CN: remove Translator field in header template",
+          "url": "https://lore.kernel.org/linux-doc/20261130092548.650153000@wyuan.org/",
+          "part": 2
         }
       ],
-      "source": "https://lore.kernel.org/linux-doc/tencent_FCA3F4312E849777081742CBAF2CD6BBA007@qq.com/",
-      "status": "applied",
-      "note": "Applied.",
-      "references": [],
-      "previous_versions": [
-        {
-          "version": 1,
-          "date": "2026-05-10",
-          "title": "docs/zh_CN: update admin-guide/index.rst translation",
-          "source": "https://lore.kernel.org/linux-doc/tencent_7ADF2D1EBD8EAD2028BC93BA7858EA655D0A@qq.com/",
-          "archived_messages": 1
-        }
-      ]
-    },
-    {
-      "key": "46e1e3c93f98",
-      "author": "chengyaqiang",
-      "email": "chengyaqiang@chengyaqiang.com",
-      "date": "2026-05-22",
-      "version": 1,
-      "total": 1,
-      "title": "docs/zh_CN: fix KASAN SW_TAGS mode description",
-      "patches": [
-        {
-          "subject": "[PATCH] docs/zh_CN: fix KASAN SW_TAGS mode description",
-          "url": "https://lore.kernel.org/linux-doc/20260522075735.2022734-1-chengyaqiang@chengyaqiang.com/",
-          "part": 1
-        }
-      ],
-      "source": "https://lore.kernel.org/linux-doc/20260522075735.2022734-1-chengyaqiang@chengyaqiang.com/",
+      "source": "https://lore.kernel.org/linux-doc/20261130092246.922704000@wyuan.org/",
       "status": "applied",
       "note": "Applied.",
       "references": [],
       "previous_versions": []
     },
     {
-      "key": "663a6fe5231b",
-      "author": "Kefan Bai",
-      "email": "baikefan@leap-io-kernel.com",
-      "date": "2026-05-21",
-      "version": 7,
-      "total": 8,
-      "title": "docs/zh_CN: Add index.rst translation",
+      "key": "c0a2f5185e6c",
+      "author": "Dongliang Mu",
+      "email": "dzm91@hust.edu.cn",
+      "date": "2026-11-28",
+      "version": 4,
+      "total": 9,
+      "title": "docs/zh_CN: align translation paths and update guides",
       "patches": [
         {
-          "subject": "[PATCH v7 1/8] docs/zh_CN: Add index.rst translation",
-          "url": "https://lore.kernel.org/linux-doc/27f8c02f2d78b37dd5d640fbafaa60d0f0ea9c95.1779355170.git.baikefan@leap-io-kernel.com/",
+          "subject": "[PATCH v4 0/9] docs/zh_CN: align translation paths and update guides",
+          "url": "https://lore.kernel.org/linux-doc/20261128064916.3481435-1-dzm91@hust.edu.cn/",
+          "part": 0
+        },
+        {
+          "subject": "[PATCH v4 1/9] docs/zh_CN: update admin-guide/index.rst translation",
+          "url": "https://lore.kernel.org/linux-doc/20261128064916.3481435-2-dzm91@hust.edu.cn/",
           "part": 1
         },
         {
-          "subject": "[PATCH v7 2/8] docs/zh_CN: Add acm.rst translation",
-          "url": "https://lore.kernel.org/linux-doc/9f865599e837c90d3048b9a8004efd65b2e3f9d3.1779355170.git.baikefan@leap-io-kernel.com/",
+          "subject": "[PATCH v4 2/9] docs/zh_CN: update admin-guide/README.rst translation",
+          "url": "https://lore.kernel.org/linux-doc/20261128064916.3481435-3-dzm91@hust.edu.cn/",
           "part": 2
         },
         {
-          "subject": "[PATCH v7 3/8] docs/zh_CN: Add authorization.rst translation",
-          "url": "https://lore.kernel.org/linux-doc/81ba1ef4d22d6e5104614987b09dfce85af6ed0e.1779355170.git.baikefan@leap-io-kernel.com/",
+          "subject": "[PATCH v4 3/9] docs/zh_CN: add media administrator guide translations",
+          "url": "https://lore.kernel.org/linux-doc/20261128064916.3481435-4-dzm91@hust.edu.cn/",
           "part": 3
         },
         {
-          "subject": "[PATCH v7 4/8] docs/zh_CN: Add chipidea.rst translation",
-          "url": "https://lore.kernel.org/linux-doc/62f3a25c6695bb3b6ef61d430e5858ba6513939e.1779355170.git.baikefan@leap-io-kernel.com/",
+          "subject": "[PATCH v4 4/9] docs/zh_CN: reorganize process debugging guides",
+          "url": "https://lore.kernel.org/linux-doc/20261128064916.3481435-5-dzm91@hust.edu.cn/",
           "part": 4
         },
         {
-          "subject": "[PATCH v7 5/8] docs/zh_CN: Add dwc3.rst translation",
-          "url": "https://lore.kernel.org/linux-doc/1fd5678e36ebeb4f37e224a59136ef4f4dcc8340.1779355170.git.baikefan@leap-io-kernel.com/",
+          "subject": "[PATCH v4 5/9] docs/zh_CN: update magic-number to match upstream",
+          "url": "https://lore.kernel.org/linux-doc/20261128064916.3481435-6-dzm91@hust.edu.cn/",
           "part": 5
         },
         {
-          "subject": "[PATCH v7 6/8] docs/zh_CN: Add ehci.rst translation",
-          "url": "https://lore.kernel.org/linux-doc/7323e9def418415c3eab67bc539ceec0e986f3cb.1779355170.git.baikefan@leap-io-kernel.com/",
+          "subject": "[PATCH v4 6/9] docs/zh_CN: reorganize media driver API translations",
+          "url": "https://lore.kernel.org/linux-doc/20261128064916.3481435-7-dzm91@hust.edu.cn/",
           "part": 6
         },
         {
-          "subject": "[PATCH v7 7/8] docs/zh_CN: Add usbmon.rst translation",
-          "url": "https://lore.kernel.org/linux-doc/f81ab69649d6cc2b0481db6eb73978e725005f3a.1779355170.git.baikefan@leap-io-kernel.com/",
+          "subject": "[PATCH v4 7/9] docs/zh_CN: move GFS2 translations into filesystems/gfs2",
+          "url": "https://lore.kernel.org/linux-doc/20261128064916.3481435-8-dzm91@hust.edu.cn/",
           "part": 7
         },
         {
-          "subject": "[PATCH v7 8/8] docs/zh_CN: Add CREDITS translation",
-          "url": "https://lore.kernel.org/linux-doc/634084009a0833a70efd269229919476ffe81b22.1779355170.git.baikefan@leap-io-kernel.com/",
+          "subject": "[PATCH v4 8/9] docs/zh_CN: update networking/xfrm/xfrm_proc.rst translation",
+          "url": "https://lore.kernel.org/linux-doc/20261128064916.3481435-9-dzm91@hust.edu.cn/",
           "part": 8
+        },
+        {
+          "subject": "[PATCH v4 9/9] docs/zh_CN: remove stale Original fields from SCSI and IPE translations",
+          "url": "https://lore.kernel.org/linux-doc/20261128064916.3481435-10-dzm91@hust.edu.cn/",
+          "part": 9
         }
       ],
-      "source": "https://lore.kernel.org/linux-doc/27f8c02f2d78b37dd5d640fbafaa60d0f0ea9c95.1779355170.git.baikefan@leap-io-kernel.com/",
+      "source": "https://lore.kernel.org/linux-doc/20261128064916.3481435-1-dzm91@hust.edu.cn/",
       "status": "applied",
       "note": "Applied.",
+      "references": [],
+      "previous_versions": []
+    },
+    {
+      "key": "1febf2625d61",
+      "author": "YikunWei",
+      "email": "YikunWei@126.com",
+      "date": "2026-12-25",
+      "version": 7,
+      "total": 4,
+      "title": "docs/zh_CN: Add four process translations",
+      "patches": [
+        {
+          "subject": "[PATCH v7 0/4] docs/zh_CN: Add four process translations",
+          "url": "https://lore.kernel.org/linux-doc/20261225113426.6-1-YikunWei@126.com/",
+          "part": 0
+        },
+        {
+          "subject": "[PATCH v7 1/4] docs/zh_CN: Add contribution maturity model translation",
+          "url": "https://lore.kernel.org/linux-doc/20261225113426.6-2-YikunWei@126.com/",
+          "part": 1
+        },
+        {
+          "subject": "[PATCH v7 2/4] docs/zh_CN: Add deprecated translation",
+          "url": "https://lore.kernel.org/linux-doc/20261225113426.6-3-YikunWei@126.com/",
+          "part": 2
+        },
+        {
+          "subject": "[PATCH v7 3/4] docs/zh_CN: Add backporting translation",
+          "url": "https://lore.kernel.org/linux-doc/20261225113426.6-4-YikunWei@126.com/",
+          "part": 3
+        },
+        {
+          "subject": "[PATCH v7 4/4] docs/zh_CN: Add botching-up-ioctls translation",
+          "url": "https://lore.kernel.org/linux-doc/20261225113426.6-5-YikunWei@126.com/",
+          "part": 4
+        }
+      ],
+      "source": "https://lore.kernel.org/linux-doc/20261225113426.6-1-YikunWei@126.com/",
+      "status": "cooking",
+      "note": "Needs review.",
       "references": [],
       "previous_versions": [
         {
           "version": 6,
-          "date": "2026-05-10",
-          "title": "docs/zh_CN: Add index.rst translation",
-          "source": "https://lore.kernel.org/linux-doc/8446bc5a1dbebc5ef5fb94cba14e91e1a395cf6a.1778415392.git.baikefan@leap-io-kernel.com/",
-          "archived_messages": 8
-        }
-      ]
-    },
-    {
-      "key": "12ac7cc2a5e5",
-      "author": "Yan Zhu",
-      "email": "zhuyan2015@qq.com",
-      "date": "2026-04-22",
-      "version": 5,
-      "total": 1,
-      "title": "docs/zh_CN: add module-signing Chinese translation",
-      "patches": [
+          "date": "2026-12-19",
+          "title": "docs/zh_CN: Add four process translations",
+          "source": "https://lore.kernel.org/linux-doc/20261219053319.6-1-YikunWei@126.com/",
+          "archived_messages": 5
+        },
         {
-          "subject": "[PATCH v5] docs/zh_CN: add module-signing Chinese translation",
-          "url": "https://lore.kernel.org/linux-doc/tencent_654B91A551D6E7DDF311CF580D42E6FB8F06@qq.com/",
-          "part": 1
-        }
-      ],
-      "source": "https://lore.kernel.org/linux-doc/tencent_654B91A551D6E7DDF311CF580D42E6FB8F06@qq.com/",
-      "status": "applied",
-      "note": "Applied.",
-      "references": [],
-      "previous_versions": [
-        {
-          "version": 4,
-          "date": "2026-04-18",
-          "title": "docs/zh_CN: add module-signing Chinese translation",
-          "source": "https://lore.kernel.org/linux-doc/tencent_193EEE328E64C6F610B4DE835DC22CAFB209@qq.com/",
-          "archived_messages": 1
+          "version": 5,
+          "date": "2026-12-12",
+          "title": "docs/zh_CN: Add four process translations",
+          "source": "https://lore.kernel.org/linux-doc/20261212073757.4-1-YikunWei@126.com/",
+          "archived_messages": 5
         },
         {
           "version": 3,
-          "date": "2026-04-18",
-          "title": "docs/zh_CN: add module-signing Chinese translation",
-          "source": "https://lore.kernel.org/linux-doc/tencent_99B2EE128E02C6CC1120DE135D4A2DA5B309@qq.com/",
-          "archived_messages": 1
-        },
-        {
-          "version": 2,
-          "date": "2026-04-13",
-          "title": "docs/zh_CN: add module-signing Chinese translation",
-          "source": "https://lore.kernel.org/linux-doc/tencent_0101EEFDDBC5D532222BFE0EF2487DCC0805@qq.com/",
-          "archived_messages": 1
-        },
-        {
-          "version": 1,
-          "date": "2026-04-01",
-          "title": "docs/zh_CN: add module-signing Chinese translation",
-          "source": "https://lore.kernel.org/linux-doc/tencent_1BF5E860CC01A1E23DC405DD92314BE16E05@qq.com/",
-          "archived_messages": 1
-        }
-      ]
-    },
-    {
-      "key": "cb31d3335fcf",
-      "author": "Dongliang Mu",
-      "email": "dzm91@hust.edu.cn",
-      "date": "2026-04-20",
-      "version": 1,
-      "total": 1,
-      "title": "docs/zh_CN: restructure how-to.rst patch submission workflow",
-      "patches": [
-        {
-          "subject": "[PATCH] docs/zh_CN: restructure how-to.rst patch submission workflow",
-          "url": "https://lore.kernel.org/linux-doc/20260420115647.2718959-1-dzm91@hust.edu.cn/",
-          "part": 1
-        }
-      ],
-      "source": "https://lore.kernel.org/linux-doc/20260420115647.2718959-1-dzm91@hust.edu.cn/",
-      "status": "applied",
-      "note": "Applied.",
-      "references": [],
-      "previous_versions": []
-    },
-    {
-      "key": "0bba29f92a85",
-      "author": "Dongliang Mu",
-      "email": "dzm91@hust.edu.cn",
-      "date": "2026-04-18",
-      "version": 1,
-      "total": 1,
-      "title": "docs/zh_CN: polish how-to.rst",
-      "patches": [
-        {
-          "subject": "[PATCH] docs/zh_CN: polish how-to.rst",
-          "url": "https://lore.kernel.org/linux-doc/20260418091014.2064780-1-dzm91@hust.edu.cn/",
-          "part": 1
-        }
-      ],
-      "source": "https://lore.kernel.org/linux-doc/20260418091014.2064780-1-dzm91@hust.edu.cn/",
-      "status": "applied",
-      "note": "Applied.",
-      "references": [],
-      "previous_versions": []
-    },
-    {
-      "key": "efe411383ddc",
-      "author": "Ben Guo",
-      "email": "ben.guo@openatom.club",
-      "date": "2026-04-16",
-      "version": 1,
-      "total": 1,
-      "title": "docs/zh_CN: add --no-merges to git log example in how-to.rst",
-      "patches": [
-        {
-          "subject": "[PATCH] docs/zh_CN: add --no-merges to git log example in how-to.rst",
-          "url": "https://lore.kernel.org/linux-doc/20260416042647.3646595-1-ben.guo@openatom.club/",
-          "part": 1
-        }
-      ],
-      "source": "https://lore.kernel.org/linux-doc/20260416042647.3646595-1-ben.guo@openatom.club/",
-      "status": "applied",
-      "note": "Applied.",
-      "references": [],
-      "previous_versions": []
-    },
-    {
-      "key": "430933e090eb",
-      "author": "Ben Guo",
-      "email": "ben.guo@openatom.club",
-      "date": "2026-04-10",
-      "version": 2,
-      "total": 4,
-      "title": "docs/zh_CN: update rust/ subsystem translations",
-      "patches": [
-        {
-          "subject": "[PATCH v2 0/4] docs/zh_CN: update rust/ subsystem translations",
-          "url": "https://lore.kernel.org/linux-doc/cover.1775786987.git.ben.guo@openatom.club/",
-          "part": 0
-        },
-        {
-          "subject": "[PATCH v2 1/4] docs/zh_CN: update rust/arch-support.rst translation",
-          "url": "https://lore.kernel.org/linux-doc/bc2b5eb22841e2d2cbec5626d50afd412684f572.1775786987.git.ben.guo@openatom.club/",
-          "part": 1
-        },
-        {
-          "subject": "[PATCH v2 2/4] docs/zh_CN: update rust/coding-guidelines.rst translation",
-          "url": "https://lore.kernel.org/linux-doc/325c883beeb39f33e16398679bcb17d8c4ec7564.1775786987.git.ben.guo@openatom.club/",
-          "part": 2
-        },
-        {
-          "subject": "[PATCH v2 3/4] docs/zh_CN: update rust/quick-start.rst translation",
-          "url": "https://lore.kernel.org/linux-doc/8fcf0af3e5cddaa754de98098360825c9b820fb7.1775786987.git.ben.guo@openatom.club/",
-          "part": 3
-        },
-        {
-          "subject": "[PATCH v2 4/4] docs/zh_CN: update rust/index.rst translation",
-          "url": "https://lore.kernel.org/linux-doc/9b5c43b963d74ac39f3d8d1c0d4178c7afb5c48b.1775786987.git.ben.guo@openatom.club/",
-          "part": 4
-        }
-      ],
-      "source": "https://lore.kernel.org/linux-doc/cover.1775786987.git.ben.guo@openatom.club/",
-      "status": "applied",
-      "note": "Applied.",
-      "references": [],
-      "previous_versions": [
-        {
-          "version": 1,
-          "date": "2026-04-08",
-          "title": "docs/zh_CN: update rust/ subsystem translations",
-          "source": "https://lore.kernel.org/linux-doc/cover.1775619061.git.ben.guo@openatom.club/",
+          "date": "2026-11-30",
+          "title": "docs/zh_CN: Add four process translations",
+          "source": "https://lore.kernel.org/linux-doc/20261130103148.3774-1-YikunWei@126.com/",
           "archived_messages": 5
         }
       ]
     },
     {
-      "key": "d0f03483694f",
-      "author": "Song Hongyi",
-      "email": "szpcq123@gmail.com",
-      "date": "2026-03-11",
-      "version": 2,
-      "total": 1,
-      "title": "docs/zh_CN: sync process/2.Process.rst with English version",
+      "key": "69ac90b94dff",
+      "author": "Yi Dongquan",
+      "email": "1050663363@qq.com",
+      "date": "2026-12-23",
+      "version": 5,
+      "total": 4,
+      "title": "docs/zh_CN: translate key management documentation",
       "patches": [
         {
-          "subject": "[PATCH v2] docs/zh_CN: sync process/2.Process.rst with English version",
-          "url": "https://lore.kernel.org/linux-doc/20260311123107.329769-1-szpcq123@gmail.com/",
-          "part": 1
-        }
-      ],
-      "source": "https://lore.kernel.org/linux-doc/20260311123107.329769-1-szpcq123@gmail.com/",
-      "status": "applied",
-      "note": "Applied.",
-      "references": [],
-      "previous_versions": [
-        {
-          "version": 1,
-          "date": "2026-02-25",
-          "title": "docs/zh_CN: sync process/2.Process.rst with English version",
-          "source": "https://lore.kernel.org/linux-doc/20260225151013.200635-1-szpcq123@gmail.com/",
-          "archived_messages": 1
-        }
-      ]
-    },
-    {
-      "key": "a6572fcdf8c9",
-      "author": "LIU Haoyang",
-      "email": "tttturtleruss@gmail.com",
-      "date": "2026-03-05",
-      "version": 2,
-      "total": 1,
-      "title": "docs/zh_CN: fix an inconsistent statement in dev-tools/testing-overview",
-      "patches": [
-        {
-          "subject": "[PATCH V2] docs/zh_CN: fix an inconsistent statement in dev-tools/testing-overview",
-          "url": "https://lore.kernel.org/linux-doc/20260305201100.10119-1-tttturtleruss@gmail.com/",
-          "part": 1
-        }
-      ],
-      "source": "https://lore.kernel.org/linux-doc/20260305201100.10119-1-tttturtleruss@gmail.com/",
-      "status": "applied",
-      "note": "Applied.",
-      "references": [],
-      "previous_versions": [
-        {
-          "version": 1,
-          "date": "2026-03-05",
-          "title": "docs/zh_CN: fix an inconsistent statement in dev-tools/testing-overview",
-          "source": "https://lore.kernel.org/linux-doc/20260305192048.16405-1-tttturtleruss@gmail.com/",
-          "archived_messages": 1
-        }
-      ]
-    },
-    {
-      "key": "0b7b0c7c97b1",
-      "author": "Weijie Yuan",
-      "email": "wy@wyuan.org",
-      "date": "2026-07-09",
-      "version": 1,
-      "total": 1,
-      "title": "docs/zh_CN: add docs-next checkout workaround",
-      "patches": [
-        {
-          "subject": "[PATCH] docs/zh_CN: add docs-next checkout workaround",
-          "url": "https://lore.kernel.org/linux-doc/4e5e728877c77a89f6c59e89c88ba8ffa8842643.1783609005.git.wy@wyuan.org/",
-          "part": 1
-        }
-      ],
-      "source": "https://lore.kernel.org/linux-doc/4e5e728877c77a89f6c59e89c88ba8ffa8842643.1783609005.git.wy@wyuan.org/",
-      "status": "cooking",
-      "note": "Needs review.",
-      "references": [],
-      "previous_versions": []
-    },
-    {
-      "key": "d7621570f1b7",
-      "author": "Doehyun Baek",
-      "email": "doehyunbaek@gmail.com",
-      "date": "2026-07-08",
-      "version": 6,
-      "total": 7,
-      "title": "docs/zh_CN: update DAMON translations",
-      "patches": [
-        {
-          "subject": "[PATCH v6 0/7] docs/zh_CN: update DAMON translations",
-          "url": "https://lore.kernel.org/linux-doc/20260708073246.1652828-1-doehyunbaek@gmail.com/",
+          "subject": "[PATCH v5 0/4] docs/zh_CN: translate key management documentation",
+          "url": "https://lore.kernel.org/linux-doc/tencent_718370F09AD53412DC2FA403E012DCA13009@qq.com/",
           "part": 0
         },
         {
-          "subject": "[PATCH v6 1/7] docs/zh_CN: update DAMON design translation",
-          "url": "https://lore.kernel.org/linux-doc/20260708073246.1652828-2-doehyunbaek@gmail.com/",
+          "subject": "[PATCH v5 1/4] docs/zh_CN: add eCryptfs encrypted keys translation",
+          "url": "https://lore.kernel.org/linux-doc/tencent_30FF718A9A273440DCB7A549E0C0DD313009@qq.com/",
           "part": 1
         },
         {
-          "subject": "[PATCH v6 2/7] docs/zh_CN: add DAMON_STAT usage translation",
-          "url": "https://lore.kernel.org/linux-doc/20260708073246.1652828-3-doehyunbaek@gmail.com/",
+          "subject": "[PATCH v5 2/4] docs/zh_CN: translate keys core documentation",
+          "url": "https://lore.kernel.org/linux-doc/tencent_3EBA8B61DAE16C348F6A78B93B4A43C0B90A@qq.com/",
           "part": 2
         },
         {
-          "subject": "[PATCH v6 3/7] docs/zh_CN: update DAMON index translation",
-          "url": "https://lore.kernel.org/linux-doc/20260708073246.1652828-4-doehyunbaek@gmail.com/",
+          "subject": "[PATCH v5 3/4] docs/zh_CN: translate key request documentation",
+          "url": "https://lore.kernel.org/linux-doc/tencent_D66958BB974A0BC0A5B9F7626EE0F035EB0A@qq.com/",
           "part": 3
         },
         {
-          "subject": "[PATCH v6 4/7] docs/zh_CN: update DAMON start translation",
-          "url": "https://lore.kernel.org/linux-doc/20260708073246.1652828-5-doehyunbaek@gmail.com/",
+          "subject": "[PATCH v5 4/4] docs/zh_CN: translate trusted and encrypted keys documentation",
+          "url": "https://lore.kernel.org/linux-doc/tencent_7B10B83BF727CC2D9CFAE6090D32F723E907@qq.com/",
           "part": 4
-        },
-        {
-          "subject": "[PATCH v6 5/7] docs/zh_CN: update DAMON usage translation",
-          "url": "https://lore.kernel.org/linux-doc/20260708073246.1652828-6-doehyunbaek@gmail.com/",
-          "part": 5
-        },
-        {
-          "subject": "[PATCH v6 6/7] docs/zh_CN: update DAMON reclaim translation",
-          "url": "https://lore.kernel.org/linux-doc/20260708073246.1652828-7-doehyunbaek@gmail.com/",
-          "part": 6
-        },
-        {
-          "subject": "[PATCH v6 7/7] docs/zh_CN: update DAMON LRU sort translation",
-          "url": "https://lore.kernel.org/linux-doc/20260708073246.1652828-8-doehyunbaek@gmail.com/",
-          "part": 7
         }
       ],
-      "source": "https://lore.kernel.org/linux-doc/20260708073246.1652828-1-doehyunbaek@gmail.com/",
+      "source": "https://lore.kernel.org/linux-doc/tencent_718370F09AD53412DC2FA403E012DCA13009@qq.com/",
       "status": "cooking",
       "note": "Needs review.",
       "references": [],
       "previous_versions": [
         {
           "version": 4,
-          "date": "2026-06-09",
-          "title": "docs/zh_CN: update DAMON documentation translation",
-          "source": "https://lore.kernel.org/linux-doc/ef9e2347564b2ffebe231b20e4da049cbceb2374.1781015560.git.doehyunbaek@gmail.com/",
-          "archived_messages": 1
+          "date": "2026-12-23",
+          "title": "docs/zh_CN: translate key management documentation",
+          "source": "https://lore.kernel.org/linux-doc/tencent_98DCA9A4D3E162DC0F311B70509B0F357209@qq.com/",
+          "archived_messages": 5
         },
         {
           "version": 3,
-          "date": "2026-06-08",
-          "title": "docs/zh_CN: update DAMON usage Chinese translation",
-          "source": "https://lore.kernel.org/linux-doc/20260608065745.1587885-2-doehyunbaek@gmail.com/",
-          "archived_messages": 1
+          "date": "2026-12-22",
+          "title": "docs/zh_CN: translate key management documentation",
+          "source": "https://lore.kernel.org/linux-doc/tencent_C81D77666924384E773C4C6F1CBD664C0D07@qq.com/",
+          "archived_messages": 5
         },
         {
           "version": 2,
-          "date": "2026-06-08",
-          "title": "docs/zh_CN: update DAMON usage Chinese translation",
-          "source": "https://lore.kernel.org/linux-doc/20260608060302.1564003-2-doehyunbaek@gmail.com/",
+          "date": "2026-12-22",
+          "title": "docs/zh_CN: translate trusted and encrypted keys documentation",
+          "source": "https://lore.kernel.org/linux-doc/tencent_979EDD73A493E1A6DCDF30A7704E9A553409@qq.com/",
           "archived_messages": 1
         },
         {
           "version": 1,
-          "date": "2026-05-23",
-          "title": "docs/zh_CN: update DAMON usage sysfs documentation",
-          "source": "https://lore.kernel.org/linux-doc/20260523094420.741003-2-doehyunbaek@gmail.com/",
-          "archived_messages": 1
+          "date": "2026-12-21",
+          "title": "docs/zh_CN: translate key management documentation",
+          "source": "https://lore.kernel.org/linux-doc/tencent_04A8CD331A1AEE04D231705EEE3B98D03808@qq.com/",
+          "archived_messages": 5
         }
       ]
     },
     {
-      "key": "0c8a552c1114",
-      "author": "Jiandong Qiu",
-      "email": "qiujiandong1998@gmail.com",
-      "date": "2026-07-06",
-      "version": 3,
-      "total": 2,
-      "title": "docs/zh_CN: update translation of doc-guide/sphinx.rst",
+      "key": "3a9a5fd59908",
+      "author": "Chenjia Lv",
+      "email": "lvchenjia@163.com",
+      "date": "2026-12-23",
+      "version": 1,
+      "total": 1,
+      "title": "docs/zh_CN: sync mm/ksm.rst with upstream",
       "patches": [
         {
-          "subject": "[PATCH v3 0/2] docs/zh_CN: update translation of doc-guide/sphinx.rst",
-          "url": "https://lore.kernel.org/linux-doc/20260706151358.2103703-1-qiujiandong1998@gmail.com/",
+          "subject": "[PATCH] docs/zh_CN: sync mm/ksm.rst with upstream",
+          "url": "https://lore.kernel.org/linux-doc/20261223140435.15195-1-lvchenjia@163.com/",
+          "part": 1
+        }
+      ],
+      "source": "https://lore.kernel.org/linux-doc/20261223140435.15195-1-lvchenjia@163.com/",
+      "status": "cooking",
+      "note": "Needs review.",
+      "references": [],
+      "previous_versions": []
+    },
+    {
+      "key": "5283060ddfe6",
+      "author": "Ronghan Yu",
+      "email": "dDostalker@foxmail.com",
+      "date": "2026-12-20",
+      "version": 3,
+      "total": 2,
+      "title": "docs/zh_CN: translate perf security and LSM BPF docs",
+      "patches": [
+        {
+          "subject": "[PATCH v3 0/2] docs/zh_CN: translate perf security and LSM BPF docs",
+          "url": "https://lore.kernel.org/linux-doc/tencent_B59498A8CFB8C74A00AFDE73D5895A64E00A@qq.com/",
           "part": 0
         },
         {
-          "subject": "[PATCH v3 1/2] docs/zh_CN: add process/changes.rst translation",
-          "url": "https://lore.kernel.org/linux-doc/20260706151358.2103703-2-qiujiandong1998@gmail.com/",
+          "subject": "[PATCH v3 1/2] docs/zh_CN: translate admin-guide/perf-security.rst",
+          "url": "https://lore.kernel.org/linux-doc/tencent_176FE629F60298EC3EBD8EC6221E67D3C405@qq.com/",
           "part": 1
         },
         {
-          "subject": "[PATCH v3 2/2] docs/zh_CN: update sphinx.rst translation",
-          "url": "https://lore.kernel.org/linux-doc/20260706151358.2103703-3-qiujiandong1998@gmail.com/",
+          "subject": "[PATCH v3 2/2] docs/zh_CN: translate bpf/prog_lsm.rst",
+          "url": "https://lore.kernel.org/linux-doc/tencent_4889339FB117C098F7BA75E4163A38E42608@qq.com/",
           "part": 2
         }
       ],
-      "source": "https://lore.kernel.org/linux-doc/20260706151358.2103703-1-qiujiandong1998@gmail.com/",
+      "source": "https://lore.kernel.org/linux-doc/tencent_B59498A8CFB8C74A00AFDE73D5895A64E00A@qq.com/",
       "status": "cooking",
       "note": "Needs review.",
       "references": [],
       "previous_versions": [
         {
           "version": 2,
-          "date": "2026-06-21",
-          "title": "docs/zh_CN: update translations for process/changes.rst and sphinx.rst",
-          "source": "https://lore.kernel.org/linux-doc/20260621131215.1303439-1-qiujiandong1998@gmail.com/",
+          "date": "2026-12-17",
+          "title": "docs/zh_CN: translate perf security and LSM BPF docs",
+          "source": "https://lore.kernel.org/linux-doc/tencent_BDCABD691DA9C5044EBB89ED8C7C6C1AF006@qq.com/",
           "archived_messages": 3
         },
         {
           "version": 1,
-          "date": "2026-06-19",
-          "title": "docs/zh_CN: update translation of doc-guide/sphinx.rst",
-          "source": "https://lore.kernel.org/linux-doc/20260619140245.1982921-1-qiujiandong1998@gmail.com/",
-          "archived_messages": 4
+          "date": "2026-12-15",
+          "title": "docs/zh_CN: translate perf security and LSM BPF docs",
+          "source": "https://lore.kernel.org/linux-doc/tencent_5C60947B9E3A010B2F9C3A93CA1990D87C07@qq.com/",
+          "archived_messages": 3
         }
       ]
     },
     {
-      "key": "b9ac27ffbc74",
-      "author": "Yan Zhu",
-      "email": "zhuyan2015@qq.com",
-      "date": "2026-06-12",
-      "version": 1,
-      "total": 10,
-      "title": "docs/zh_CN: add LSM admin-guide Chinese translation",
+      "key": "f2fd7f5207ee",
+      "author": "xiongwei.song",
+      "email": "xiongwei.song@linux.dev",
+      "date": "2026-12-18",
+      "version": 5,
+      "total": 2,
+      "title": "docs/zh_CN: Add RCU/index.rst translation",
       "patches": [
         {
-          "subject": "[PATCH 00/10] docs/zh_CN: add LSM admin-guide Chinese translation",
-          "url": "https://lore.kernel.org/linux-doc/tencent_001080DF135CEE2CD1B260EFA08E3CC71A09@qq.com/",
-          "part": 0
-        },
-        {
-          "subject": "[PATCH 01/10] docs/zh_CN: add LSM/index Chinese translation",
-          "url": "https://lore.kernel.org/linux-doc/tencent_7080BF6BB8F05936649DDC091FFD8C45210A@qq.com/",
+          "subject": "[PATCH v5 1/2] docs/zh_CN: Add RCU/index.rst translation",
+          "url": "https://lore.kernel.org/linux-doc/20261218132107.5357-2-xiongwei.song@linux.dev/",
           "part": 1
         },
         {
-          "subject": "[PATCH 02/10] docs/zh_CN: add LSM/apparmor Chinese translation",
-          "url": "https://lore.kernel.org/linux-doc/tencent_F3D55D1A2C8FB266EE628EF8C68C10DEDF09@qq.com/",
+          "subject": "[PATCH v5 2/2] docs/zh_CN: Add RCU/whatisRCU.rst Chinese translation",
+          "url": "https://lore.kernel.org/linux-doc/20261218132107.5357-3-xiongwei.song@linux.dev/",
           "part": 2
-        },
-        {
-          "subject": "[PATCH 03/10] docs/zh_CN: add LSM/LoadPin Chinese translation",
-          "url": "https://lore.kernel.org/linux-doc/tencent_4D8EDAC71A10FADF8B5C682C57B266EE1A09@qq.com/",
-          "part": 3
-        },
-        {
-          "subject": "[PATCH 04/10] docs/zh_CN: add LSM/SELinux Chinese translation",
-          "url": "https://lore.kernel.org/linux-doc/tencent_03EFCA2E14961D59A37729478C633B085008@qq.com/",
-          "part": 4
-        },
-        {
-          "subject": "[PATCH 05/10] docs/zh_CN: add LSM/Smack Chinese translation",
-          "url": "https://lore.kernel.org/linux-doc/tencent_BABBA8A3BDB14504B377071745CBB3ACB607@qq.com/",
-          "part": 5
-        },
-        {
-          "subject": "[PATCH 06/10] docs/zh_CN: add LSM/tomoyo Chinese translation",
-          "url": "https://lore.kernel.org/linux-doc/tencent_584BF9CEE8686B0C1981EF5DCDE5CAB22005@qq.com/",
-          "part": 6
-        },
-        {
-          "subject": "[PATCH 07/10] docs/zh_CN: add LSM/Yama Chinese translation",
-          "url": "https://lore.kernel.org/linux-doc/tencent_D565966559E777D84773634D0813EFD52E08@qq.com/",
-          "part": 7
-        },
-        {
-          "subject": "[PATCH 08/10] docs/zh_CN: add LSM/SafeSetID Chinese translation",
-          "url": "https://lore.kernel.org/linux-doc/tencent_9C8FD8C64E11E0DED95D122C95B326EE1209@qq.com/",
-          "part": 8
-        },
-        {
-          "subject": "[PATCH 09/10] docs/zh_CN: add LSM/ipe Chinese translation",
-          "url": "https://lore.kernel.org/linux-doc/tencent_DADDE291CA580302EB7BB40B83A552D6F006@qq.com/",
-          "part": 9
-        },
-        {
-          "subject": "[PATCH 10/10] docs/zh_CN: add LSM/landlock Chinese translation",
-          "url": "https://lore.kernel.org/linux-doc/tencent_B27B8B8B80A567D6C21DDDD1C6981982DE06@qq.com/",
-          "part": 10
         }
       ],
-      "source": "https://lore.kernel.org/linux-doc/tencent_001080DF135CEE2CD1B260EFA08E3CC71A09@qq.com/",
-      "status": "cold",
-      "note": "No update for over one month.",
+      "source": "https://lore.kernel.org/linux-doc/20261218132107.5357-2-xiongwei.song@linux.dev/",
+      "status": "cooking",
+      "note": "Needs review.",
+      "references": [],
+      "previous_versions": [
+        {
+          "version": 4,
+          "date": "2026-12-08",
+          "title": "docs/zh_CN: Add RCU/index.rst translation",
+          "source": "https://lore.kernel.org/linux-doc/20261208140348.8057-2-xiongwei.song@linux.dev/",
+          "archived_messages": 2
+        },
+        {
+          "version": 3,
+          "date": "2026-11-26",
+          "title": "docs/zh_CN: Add RCU/index.rst translation",
+          "source": "https://lore.kernel.org/linux-doc/20261126132802.6627-2-xiongwei.song@linux.dev/",
+          "archived_messages": 2
+        },
+        {
+          "version": 2,
+          "date": "2026-11-18",
+          "title": "docs/zh_CN: Add RCU/index.rst translation",
+          "source": "https://lore.kernel.org/linux-doc/20261118131636.5131-2-xiongwei.song@linux.dev/",
+          "archived_messages": 2
+        }
+      ]
+    },
+    {
+      "key": "bf907b450aa9",
+      "author": "Wu Ming Yi",
+      "email": "1018245506@qq.com",
+      "date": "2026-12-18",
+      "version": 1,
+      "total": 1,
+      "title": "docs/zh_CN: add real-time core-api translation",
+      "patches": [
+        {
+          "subject": "[PATCH] docs/zh_CN: add real-time core-api translation",
+          "url": "https://lore.kernel.org/linux-doc/tencent_6A0C3F5F1675105A0D451A7C4A3F6A964108@qq.com/",
+          "part": 1
+        }
+      ],
+      "source": "https://lore.kernel.org/linux-doc/tencent_6A0C3F5F1675105A0D451A7C4A3F6A964108@qq.com/",
+      "status": "cooking",
+      "note": "Needs review.",
       "references": [],
       "previous_versions": []
     },
     {
-      "key": "451ee7c72053",
-      "author": "Kefan Bai",
-      "email": "baikefan@leap-io-kernel.com",
-      "date": "2026-06-01",
-      "version": 4,
+      "key": "c5043b084255",
+      "author": "Yaoze Wang (Yunyun)",
+      "email": "wangyaoze999@gmail.com",
+      "date": "2026-12-06",
+      "version": 2,
       "total": 1,
-      "title": "docs/zh_CN: usb: refine translated wording and formatting",
+      "title": "docs/zh_CN: Add i3c Chinese translation",
       "patches": [
         {
-          "subject": "[PATCH v4] docs/zh_CN: usb: refine translated wording and formatting",
-          "url": "https://lore.kernel.org/linux-doc/20260601082652.650303-1-baikefan@leap-io-kernel.com/",
+          "subject": "[PATCH v2] docs/zh_CN: Add i3c Chinese translation",
+          "url": "https://lore.kernel.org/linux-doc/20261206132736.31-1-wangyaoze999@gmail.com/",
           "part": 1
         }
       ],
-      "source": "https://lore.kernel.org/linux-doc/20260601082652.650303-1-baikefan@leap-io-kernel.com/",
-      "status": "cold",
-      "note": "No update for over one month.",
+      "source": "https://lore.kernel.org/linux-doc/20261206132736.31-1-wangyaoze999@gmail.com/",
+      "status": "cooking",
+      "note": "Needs review.",
+      "references": [],
+      "previous_versions": []
+    },
+    {
+      "key": "944ba21b158c",
+      "author": "Yiming Wang",
+      "email": "yiming050305@gmail.com",
+      "date": "2026-12-05",
+      "version": 1,
+      "total": 1,
+      "title": "docs/zh_CN: Add locking/pi-futex Chinese translation",
+      "patches": [
+        {
+          "subject": "[PATCH] docs/zh_CN: Add locking/pi-futex Chinese translation",
+          "url": "https://lore.kernel.org/linux-doc/20261205215929.97891-1-yiming050305@gmail.com/",
+          "part": 1
+        }
+      ],
+      "source": "https://lore.kernel.org/linux-doc/20261205215929.97891-1-yiming050305@gmail.com/",
+      "status": "cooking",
+      "note": "Needs review.",
+      "references": [],
+      "previous_versions": []
+    },
+    {
+      "key": "f83b34293d82",
+      "author": "Shixiaoshi",
+      "email": "shixiaoshi@shixiaoshi0417.com",
+      "date": "2026-12-05",
+      "version": 1,
+      "total": 1,
+      "title": "docs/zh_CN: update parse-headers usage and example",
+      "patches": [
+        {
+          "subject": "[PATCH] docs/zh_CN: update parse-headers usage and example",
+          "url": "https://lore.kernel.org/linux-doc/20261205153211.12748-1-shixiaoshi@shixiaoshi0417.com/",
+          "part": 1
+        }
+      ],
+      "source": "https://lore.kernel.org/linux-doc/20261205153211.12748-1-shixiaoshi@shixiaoshi0417.com/",
+      "status": "cooking",
+      "note": "Needs review.",
+      "references": [],
+      "previous_versions": []
+    },
+    {
+      "key": "a94fa9173e9f",
+      "author": "Zixin Wang",
+      "email": "w1355457260@gmail.com",
+      "date": "2026-11-28",
+      "version": 3,
+      "total": 1,
+      "title": "docs/zh_CN: Add core-api/irq managed_irq Chinese translation",
+      "patches": [
+        {
+          "subject": "[PATCH v3] docs/zh_CN: Add core-api/irq managed_irq Chinese translation",
+          "url": "https://lore.kernel.org/linux-doc/20261128091723.983803-1-w1355457260@gmail.com/",
+          "part": 1
+        }
+      ],
+      "source": "https://lore.kernel.org/linux-doc/20261128091723.983803-1-w1355457260@gmail.com/",
+      "status": "cooking",
+      "note": "Needs review.",
       "references": [],
       "previous_versions": [
         {
-          "version": 3,
-          "date": "2026-06-01",
-          "title": "docs/zh_CN: usb: refine translated wording and formatting",
-          "source": "https://lore.kernel.org/linux-doc/20260601033945.555210-1-baikefan@leap-io-kernel.com/",
-          "archived_messages": 1
-        },
-        {
           "version": 2,
-          "date": "2026-05-31",
-          "title": "docs/zh_CN: usb: cleanup translated wording and formatting",
-          "source": "https://lore.kernel.org/linux-doc/20260531140605.246446-1-baikefan@leap-io-kernel.com/",
+          "date": "2026-11-20",
+          "title": "docs/zh_CN: Add core-api/irq managed_irq Chinese translation",
+          "source": "https://lore.kernel.org/linux-doc/20261120160539.103773-1-w1355457260@gmail.com/",
           "archived_messages": 1
         },
         {
           "version": 1,
-          "date": "2026-05-31",
-          "title": "docs/zh_CN: usb: cleanup translated wording and formatting",
-          "source": "https://lore.kernel.org/linux-doc/20260531130648.242262-1-baikefan@leap-io-kernel.com/",
+          "date": "2026-11-19",
+          "title": "docs/zh_CN: Add core-api/irq managed_irq Chinese translation",
+          "source": "https://lore.kernel.org/linux-doc/20261119103147.112197-1-w1355457260@gmail.com/",
           "archived_messages": 1
         }
       ]
-    },
-    {
-      "key": "ee22f10eb9e8",
-      "author": "Xingqiu Xu",
-      "email": "hilbertanjou83@gmail.com",
-      "date": "2026-01-06",
-      "version": 3,
-      "total": 7,
-      "title": "docs/zh_CN: Translate timers/no_hz.rst",
-      "patches": [
-        {
-          "subject": "[PATCH v3 6/7] docs/zh_CN: Translate timers/no_hz.rst",
-          "url": "https://lore.kernel.org/linux-doc/b3d77a7eef83314f34d41d6df584a24229dbe52a.1767725479.git.hilbertanjou83@gmail.com/",
-          "part": 6
-        },
-        {
-          "subject": "[PATCH v3 7/7] docs/zh_CN: Translate timers delay_sleep_functions",
-          "url": "https://lore.kernel.org/linux-doc/2cdd84d575e230094c96dd56b720c15e72145c46.1767725479.git.hilbertanjou83@gmail.com/",
-          "part": 7
-        }
-      ],
-      "source": "https://lore.kernel.org/linux-doc/b3d77a7eef83314f34d41d6df584a24229dbe52a.1767725479.git.hilbertanjou83@gmail.com/",
-      "status": "cold",
-      "note": "No update for over one month.",
-      "references": [],
-      "previous_versions": []
     }
   ]
 }
